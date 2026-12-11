@@ -792,7 +792,7 @@ const Home = () => {
                     {t('documents.intitle.part1')}
                   </a>
                 </div>
-                <div className={styles.documentsButton}>
+                {/* <div className={styles.documentsButton}>
                   <a href={t('documents.links.part2')} download={t('documents.intitle.part2')}>
                     <img alt="pdf" src={pdfLogo} width={80} height={100} />
                     {t('documents.intitle.part2')}
@@ -803,7 +803,7 @@ const Home = () => {
                     <img alt="pdf" src={pdfLogo} width={80} height={100} />
                     {t('documents.intitle.part3')}
                   </a>
-              </div>
+                </div> */}
               </div>
             </div>
           </div>
@@ -1013,6 +1013,9 @@ const Home = () => {
             <div className={styles.resultsTitle}><span className={styles.blue}>РЕЗУЛЬТАТЫ</span> </div>
 
             <div className={styles.results}>
+                <a href="/Результаты Хоровой олимпиады 2025.pdf" download={"Результаты Хоровой олимпиады 2025.pdf"}>
+                  2025
+                </a>
                 <a href="/Результаты2.pdf" download={"Результаты-2023.pdf"}>
                   2023
                 </a>
